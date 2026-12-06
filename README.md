@@ -21,8 +21,8 @@ End-to-end cinema and event booking UI featuring location selection, movie/event
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/Abhishek-code-ops/Moviebookingsystem.git
-cd Moviebookingsystem
+git clone https://github.com/Abhishek-code-ops/Movie-Booking-System.git
+cd Movie-Booking-System
 
 # 2. Install dependencies
 npm install
